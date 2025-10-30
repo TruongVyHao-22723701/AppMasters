@@ -1,0 +1,6 @@
+body { background:#f5f7fa; }
+.sidebar { width:260px; min-height:100vh; background:#0b2b45; color:#fff; }
+.sidebar a { color:#fff; text-decoration:none; display:block; padding:.5rem 0; }
+.brand { font-size:1.1rem; }
+.card { border:0; }
+.table-dark th { background:#1f2b33; color:#fff; }
